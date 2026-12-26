@@ -1,4 +1,4 @@
-ERP Doc RAG Chatbot — 100% Accurate Table & T-Code Search
+DocuTrace searches your documents and shows the source page beside the answer, so you can check it. You can export results to Word or Excel.
 
 A specialized Retrieval-Augmented Generation (RAG) system built specifically for complex enterprise documentation (SAP, Oracle, Microsoft Dynamics).
 
